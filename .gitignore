@@ -1,0 +1,38 @@
+# Paketler ve derleme çıktıları / Packages and build artifacts
+*.deb
+*.deb.*
+build/
+dist/
+*.egg-info/
+
+# Python önbelleği ve sanal ortamlar / Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Yerel yapılandırma ve gizli bilgiler / Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Özel proje kayıtları / Private project records
+/PROJECT_CONTEXT.md
+/PROGRESS.md
+/DECISIONS.md
+/HANDOFF.md
+/backup/
+/temp/
+/tmp/
+*.bak
+*.swp
+*~
+
+# Oluşturulan kılavuzlar ve kayıtlar / Generated guides and recordings
+/kilavuz.html
+/kilavuz.pdf
+/kilavuz.png
+/recordings/
+/reports/
