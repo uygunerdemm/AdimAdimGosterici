@@ -1,10 +1,24 @@
 # Adım Adım Gösterici
 
-[Türkçe](README.md) · **English**
+🇹🇷 [Türkçe](README.md) | 🇬🇧 **English**
 
-[![Download the DEB package](https://img.shields.io/badge/Download%20DEB-v1.0.0-007A78?style=for-the-badge)](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)
+Version 1.0.0 · [GPL-3.0-only](LICENSE)
 
-[Direct download: adim-adim-gosterici_1.0.0_all.deb](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb) · [All releases](https://github.com/uygunerdemm/AdimAdimGosterici/releases)
+## 📥 Download and Installation
+
+[![Download DEB Package](https://img.shields.io/badge/Download_DEB_Package-v1.0.0-2ea44f?style=for-the-badge&logo=debian&logoColor=white)](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)
+
+**[adim-adim-gosterici_1.0.0_all.deb](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)**
+
+Installation package for Pardus ETAP and Debian.
+
+Double-click the downloaded `.deb` file to install it using your graphical package manager, if available.
+
+[View all releases](https://github.com/uygunerdemm/AdimAdimGosterici/releases)
+
+---
+
+## About Adım Adım Gösterici
 
 Adım Adım Gösterici is an open-source Linux application with a Turkish user interface that automatically turns computer activities into illustrated step-by-step user guides. It captures screenshots and generates instructions as you perform a task, allowing you to review, edit, and export the resulting guide.
 
@@ -70,7 +84,7 @@ While recording, the application monitors mouse and keyboard activity in the X11
 - Before sharing a guide, check all screenshots and descriptions and remove sensitive steps as necessary.
 - Record only screens where recording is permitted and respect other people's privacy.
 
-## Build the package from source
+## Build from source
 
 Download the source code or clone the repository with Git:
 
@@ -108,7 +122,7 @@ Report bugs and suggest improvements via [GitHub Issues](https://github.com/uygu
 
 See [CHANGELOG.md](CHANGELOG.md) for the version history.
 
-## License and developer
+## Developer and license
 
 GNU General Public License, version 3 only (GPL-3.0-only). The license text is included with the source code in [LICENSE](LICENSE).
 

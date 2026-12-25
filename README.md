@@ -1,10 +1,24 @@
 # Adım Adım Gösterici
 
-**Türkçe** · [English](README.en.md)
+🇹🇷 **Türkçe** | 🇬🇧 [English](README.en.md)
 
-[![DEB paketini indir](https://img.shields.io/badge/DEB%20paketini%20indir-v1.0.0-007A78?style=for-the-badge)](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)
+Sürüm 1.0.0 · [GPL-3.0-only](LICENSE)
 
-[Doğrudan indir: adim-adim-gosterici_1.0.0_all.deb](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb) · [Tüm sürümler](https://github.com/uygunerdemm/AdimAdimGosterici/releases)
+## 📥 İndirme ve Kurulum
+
+[![DEB Paketini İndir](https://img.shields.io/badge/DEB_Paketini_İndir-v1.0.0-2ea44f?style=for-the-badge&logo=debian&logoColor=white)](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)
+
+**[adim-adim-gosterici_1.0.0_all.deb](https://github.com/uygunerdemm/AdimAdimGosterici/releases/download/v1.0.0/adim-adim-gosterici_1.0.0_all.deb)**
+
+Pardus ETAP ve Debian için kurulum paketi.
+
+İndirdiğiniz `.deb` dosyasına çift tıklayarak, varsa grafiksel paket yöneticisi üzerinden kurulumu gerçekleştirebilirsiniz.
+
+[Tüm sürümleri görüntüle](https://github.com/uygunerdemm/AdimAdimGosterici/releases)
+
+---
+
+## Adım Adım Gösterici Hakkında
 
 Adım Adım Gösterici, bilgisayarda gerçekleştirdiğiniz işlemleri otomatik olarak görselli ve açıklamalı adım adım kullanım kılavuzlarına dönüştüren, Türkçe arayüze sahip açık kaynaklı bir Linux uygulamasıdır. İşlemlerinizi gerçekleştirirken gerekli görüntüleri ve açıklamaları oluşturur; sonrasında kılavuzu düzenleyebilir ve dışa aktarabilirsiniz.
 
@@ -106,7 +120,7 @@ Hataları ve geliştirme önerilerini [GitHub Issues](https://github.com/uyguner
 
 Sürüm geçmişi için [CHANGELOG.md](CHANGELOG.md) dosyasına bakın.
 
-## Lisans ve geliştirici
+## Geliştirici ve lisans
 
 GNU Genel Kamu Lisansı, yalnızca sürüm 3 (GPL-3.0-only). Lisans metni kaynak kodla birlikte [LICENSE](LICENSE) dosyasında sunulur.
 
