@@ -18,6 +18,8 @@ Double-click the downloaded `.deb` file to install it using your graphical packa
 
 ---
 
+![Adım Adım Gösterici with a five-step guide. The selected step shows a click on the ETAPDF page counter and the keypad it opens.](docs/adim-adim-gosterici-1.0.0.png)
+
 ## About Adım Adım Gösterici
 
 Adım Adım Gösterici is an open-source Linux application with a Turkish user interface that automatically turns computer activities into illustrated step-by-step user guides. It captures screenshots and generates instructions as you perform a task, allowing you to review, edit, and export the resulting guide.

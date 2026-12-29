@@ -18,6 +18,8 @@ Pardus ETAP ve Debian için kurulum paketi.
 
 ---
 
+![Adım Adım Gösterici’de beş adımlık örnek kılavuz. Seçili adımda ETAPDF sayfa sayacına yapılan tıklama ve açılan tuş takımı görünüyor.](docs/adim-adim-gosterici-1.0.0.png)
+
 ## Adım Adım Gösterici Hakkında
 
 Adım Adım Gösterici, bilgisayarda gerçekleştirdiğiniz işlemleri otomatik olarak görselli ve açıklamalı adım adım kullanım kılavuzlarına dönüştüren, Türkçe arayüze sahip açık kaynaklı bir Linux uygulamasıdır. İşlemlerinizi gerçekleştirirken gerekli görüntüleri ve açıklamaları oluşturur; sonrasında kılavuzu düzenleyebilir ve dışa aktarabilirsiniz.
