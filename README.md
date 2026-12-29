@@ -39,3 +39,8 @@ Bilgisayarda yaptığınız işlemleri otomatik olarak resimli ve Türkçe kulla
 ---
 
 [Erdem Uygun](https://github.com/uygunerdemm) · Yapay zekâ desteğiyle geliştirilmiştir.
+
+
+## Ekran Görüntüleri
+
+![Adım Adım Gösterici uygulama ekran görüntüsü](docs/adim-adim-gosterici-1.0.0.png)

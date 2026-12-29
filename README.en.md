@@ -39,3 +39,8 @@ Double-click the downloaded file to install the application. Then launch Adım A
 ---
 
 [Erdem Uygun](https://github.com/uygunerdemm) · Developed with AI assistance.
+
+
+## Screenshots
+
+![Adım Adım Gösterici application screenshot](docs/adim-adim-gosterici-1.0.0.png)
